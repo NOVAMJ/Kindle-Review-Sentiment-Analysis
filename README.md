@@ -15,11 +15,11 @@
 ## 📌 Problem Statement
 Build a sentiment analysis system to automatically classify Kindle product reviews, helping businesses understand customer feedback at scale.
 
-## 🗂️ Data
+##  Data
 Dataset sourced from Amazon Product Data by Julian McAuley (UCSD).  
 [View dataset](https://jmcauley.ucsd.edu/data/amazon/)
 
-## ⚙️ Approach
+##  Approach
 In this project, we used two important columns from the dataset: **'reviewText'** (the actual customer review) and **'overall'** (the product rating). We transformed the 'overall' column into binary sentiment labels: reviews with a rating ≥ 4 were labeled as **positive (1)**, and those with rating < 4 were labeled as **negative (0)**.
 
 The approach included:
@@ -33,12 +33,12 @@ The approach included:
 
 - **Exploratory Data Analysis (EDA)**: plotted distributions of review lengths, sentiment distribution, and word frequency to get deeper insight into data before training models.
 
-## 🛠️ Tools & Technologies
+##  Tools & Technologies
 - Python (Pandas, scikit-learn, Matplotlib, Seaborn)
 - Jupyter Notebook
 - Git & GitHub
 
-## 📁 Project Structure
+##  Project Structure
 ```plaintext
 kindle-review-sentiment-analysis/
 ├── README.md
@@ -49,7 +49,7 @@ kindle-review-sentiment-analysis/
 └── models/              # Saved trained models
 ```
 
-## 🚀 How to Run
+##  How to Run
 1. Clone this repository and install dependencies
 2. Open and run `Kindle Review Sentiment Analysis.ipynb` in Jupyter Notebook
 
