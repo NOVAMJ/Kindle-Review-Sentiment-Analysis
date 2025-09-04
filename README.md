@@ -53,9 +53,9 @@ kindle-review-sentiment-analysis/
 1. Clone this repository and install dependencies
 2. Open and run `Kindle Review Sentiment Analysis.ipynb` in Jupyter Notebook
 
-## 📊 Results
+##  Results
 Achieved good accuracy and useful insights into positive and negative sentiment patterns.
 
-## 🙌 Credits
+##  Credits
 Data by Julian McAuley (UCSD).  
 Project by [Mridul Jindal].
